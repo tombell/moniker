@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/moniker.png" alt="moniker" width="600">
+</p>
+
 # moniker
 
 A command-line tool to rename MP3 files according to ID3v2 tags.
